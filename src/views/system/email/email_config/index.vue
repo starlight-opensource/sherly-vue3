@@ -7,7 +7,7 @@ defineOptions({
 });
 
 const ruleFormRef = ref();
-const { ruleForm, rules, handleOk, handleCancel } = useEmailConfig();
+const { ruleForm, rules, handleOk } = useEmailConfig();
 </script>
 
 <template>
@@ -43,7 +43,6 @@ const { ruleForm, rules, handleOk, handleCancel } = useEmailConfig();
           <el-input clearable v-model="ruleForm.startTlsFlag" />
         </el-form-item>
         <el-form-item>
-          <el-button @click="handleCancel(ruleFormRef)">一键还原</el-button>
           <el-button type="primary" @click="handleOk(ruleFormRef)">
             更新配置
           </el-button>

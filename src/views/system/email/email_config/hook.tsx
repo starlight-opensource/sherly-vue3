@@ -37,12 +37,6 @@ export function useEmailConfig() {
     }, 500);
   }
 
-  const handleCancel = formEl => {
-    if (!formEl) return;
-    formEl.resetFields();
-    onSearch();
-  };
-
   const handleOk = async (formEl: FormInstance | undefined) => {
     if (!formEl) return;
     await formEl.validate(async valid => {
@@ -67,7 +61,6 @@ export function useEmailConfig() {
     ruleForm,
     rules,
     onSearch,
-    handleOk,
-    handleCancel
+    handleOk
   };
 }

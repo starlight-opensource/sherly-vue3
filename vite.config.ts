@@ -48,7 +48,7 @@ export default ({ command, mode }: ConfigEnv): UserConfigExport => {
         "^/api/.*": {
           // 这里填写后端地址
           // target: "http://127.0.0.1:8888",
-          target: "http://123.249.17.195/",
+          target: "http://123.249.17.195:8888",
           changeOrigin: true
           // rewrite: path => path.replace(/^\/api/, "")
         }
