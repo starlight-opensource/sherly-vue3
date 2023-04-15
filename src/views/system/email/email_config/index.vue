@@ -37,10 +37,16 @@ const { ruleForm, rules, handleOk } = useEmailConfig();
           <el-input clearable v-model="ruleForm.port" />
         </el-form-item>
         <el-form-item label="SSL链接" prop="port">
-          <el-input clearable v-model="ruleForm.sslFlag" />
+          <el-radio-group v-model="ruleForm.sslFlag">
+            <el-radio label="ENABLE" size="large">启用</el-radio>
+            <el-radio label="DISABLE" size="large">禁用</el-radio>
+          </el-radio-group>
         </el-form-item>
         <el-form-item label="STARTTLS链接" prop="port">
-          <el-input clearable v-model="ruleForm.startTlsFlag" />
+          <el-radio-group v-model="ruleForm.startTlsFlag">
+            <el-radio label="ENABLE" size="large">启用</el-radio>
+            <el-radio label="DISABLE" size="large">禁用</el-radio>
+          </el-radio-group>
         </el-form-item>
         <el-form-item>
           <el-button type="primary" @click="handleOk(ruleFormRef)">

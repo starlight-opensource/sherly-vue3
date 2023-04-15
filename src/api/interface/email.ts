@@ -12,9 +12,9 @@ export type EmailGetOneRespDTO = {
   senderEmail?: string;
   /** 	发件人名称 */
   senderUser?: string;
-  /** ssl启用状态 */
+  /** ssl启用状态,可用值:ENABLE,DISABLE	 */
   sslFlag?: string;
-  /** startTLS启用状态 */
+  /** ssl启用状态,可用值:ENABLE,DISABLE	 */
   startTlsFlag?: string;
 };
 
@@ -32,9 +32,9 @@ export type EmailSaveOrUpdateReqDTO = {
   senderEmail?: string;
   /** 发件人名称 */
   senderUser?: string;
-  /** ssl启用状态 */
+  /** ssl启用状态,可用值:ENABLE,DISABLE	 */
   sslFlag?: string;
-  /** startTLS启用状态 */
+  /** ssl启用状态,可用值:ENABLE,DISABLE	 */
   startTlsFlag?: string;
 };
 
