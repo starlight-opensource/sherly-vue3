@@ -9,7 +9,7 @@ export type UserListPageReqDTO = {
   /** 用户邮箱  */
   email?: string;
   /** 可用性,可用值:ENABLE,DISABLE */
-  enable?: string;
+  usable?: string;
   /** 结束时间 */
   endTime?: string;
   /** 昵称 */
@@ -45,7 +45,7 @@ export type PageResult = {
   /** 部门名称 */
   departmentName?: string;
   /** 可用性,可用值:ENABLE,DISABLE */
-  enable?: string;
+  usable?: string;
   /** 性别,可用值:FEMALE,MALE,UNKNOWN */
   gender?: string;
   /** 昵称 */
@@ -117,7 +117,7 @@ export type UserListAllReqDTO = {
   /** 用户邮箱 */
   email?: string;
   /** 可用性,可用值:FEMALE,MALE,UNKNOWN */
-  enable?: boolean;
+  usable?: boolean;
   /** 昵称 */
   nickname?: string;
   /** 手机号 */
@@ -144,7 +144,7 @@ export type UserListAllRespDTO = {
 /** 用户禁用 - 启用 类型声明 */
 export type UserBanOneReqDTO = {
   /** 可用性,可用值:ENABLE,DISABLE */
-  enable?: string;
+  usable?: string;
   /** 用户id */
   userId?: number;
 };

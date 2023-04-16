@@ -27,7 +27,7 @@ export function useUser() {
     phone: "",
     email: "",
     departmentIds: [],
-    enable: null,
+    usable: null,
     createTime: ["", ""],
     current: 1,
     size: 10
@@ -98,11 +98,11 @@ export function useUser() {
     },
     {
       label: "状态",
-      prop: "departmentName",
+      prop: "usable",
       minWidth: 120,
       cellRenderer: ({ row }) => {
         function isDisabled() {
-          if (row.enable === "ENABLE") {
+          if (row.usable === "ENABLE") {
             return true;
           } else {
             return false;
@@ -114,7 +114,7 @@ export function useUser() {
             value={isDisabled()}
             onChange={async val => {
               await userBanOne({
-                enable: val ? "ENABLE" : "DISABLE",
+                usable: val ? "ENABLE" : "DISABLE",
                 userId: row.userId
               });
               await onSearch();

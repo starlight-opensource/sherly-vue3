@@ -95,6 +95,7 @@ const {
           show-checkbox
           check-strictly
           check-on-click-node
+          clearable
         />
       </el-form-item>
       <el-form-item label="创建时间：" prop="createTime">
@@ -106,13 +107,15 @@ const {
           start-placeholder="开始时间"
           end-placeholder="结束时间"
           value-format="YY-MM-DD hh:mm:ss"
+          clearable
         />
       </el-form-item>
-      <el-form-item label="禁用状态：" prop="enable">
+      <el-form-item label="禁用状态：" prop="usable">
         <el-select
-          v-model="form.enable"
+          v-model="form.usable"
           class="!w-[200px]"
           placeholder="请选择禁用状态"
+          clearable
         >
           <el-option value="ENABLE" label="启用" />
           <el-option value="DISABLE" label="禁用" />
