@@ -1,0 +1,11 @@
+<svg id="图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" width="0.7cm" height="0.7cm"
+     viewBox="0 0 19.98 19.93">
+    <defs>
+        <style>
+            .cls-1{fill:#231815;}.cls-2{fill:none;stroke:#eec629;stroke-linecap:round;stroke-linejoin:round;stroke-width:2px;}
+        </style>
+    </defs>
+    <path class="cls-1"
+          d="M6.74,5.57H7.85V10h0l3.67-4.41h1.25L10.06,8.91l3.18,5.45H12L9.37,9.78,7.85,11.57v2.79H6.74Z"/>
+    <rect class="cls-2" x="1.02" y="1" width="17.93" height="17.93"/>
+</svg>

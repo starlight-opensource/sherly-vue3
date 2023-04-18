@@ -1,0 +1,14 @@
+<svg id="图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" width="2.84cm" height="2.1cm"
+     viewBox="0 0 80.36 59.56">
+    <defs>
+        <style>.cls-1{fill:none;stroke:#eec629;stroke-miterlimit:10;stroke-width:2px;}</style>
+    </defs>
+    <circle class="cls-1" cx="40.16" cy="19.8" r="18.79"/>
+    <polyline class="cls-1" points="33.7 12.18 40.16 16.78 40.16 23.23"/>
+    <line class="cls-1" x1="46.52" y1="12.18" x2="40.16" y2="16.78"/>
+    <circle class="cls-1" cx="19.78" cy="39.76" r="18.79"/>
+    <circle class="cls-1" cx="60.54" cy="39.76" r="18.79"/>
+    <polyline class="cls-1" points="10.14 36.73 16.6 41.33 16.6 47.78"/>
+    <line class="cls-1" x1="22.96" y1="36.73" x2="16.6" y2="41.33"/>
+    <polyline class="cls-1" points="73.59 39.76 61.36 36.73 61.36 49.91 73.59 44.92"/>
+</svg>
