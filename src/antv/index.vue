@@ -4,8 +4,15 @@
     <div id="container" ref="containerEl"></div>
     <div id="right">
       <div style="margin-bottom: 10px">
-        <el-button type="success" plain @click="handleImport">导入</el-button>
-        <el-button type="warning" plain @click="handleExport">导出</el-button>
+        <el-button type="success" plain @click="handleImport"
+          >导入Json</el-button
+        >
+        <el-button type="warning" plain @click="handleExportJSON"
+          >导出Json</el-button
+        >
+        <el-button type="warning" plain @click="handleExportSVG"
+          >导出SVG</el-button
+        >
       </div>
       <el-form>
         <el-form-item label="属性值">
@@ -56,7 +63,7 @@ defineComponent({
   },
 });
 
-let graph = ref(null);
+let graph = ref();
 
 onMounted(() => {
   AntVDataFn.initGraph();
@@ -69,7 +76,7 @@ const classValue = ref("");
 const handleClass = () => {
   console.log(graph.value);
   // 更新 class 值
-  Store.nodeData.attr("new-class", classValue.value);
+  // Store.nodeData.attr("new-class", classValue.value);
 };
 
 // 导入
@@ -78,8 +85,8 @@ const handleImport = () => {
   visible.value = true;
 };
 
-// 导出
-const handleExport = () => {
+// 导出Json
+const handleExportJSON = () => {
   const data = graph.value.toJSON();
   if (data.cells.length) {
     const jsonData = JSON.stringify(data);
@@ -93,6 +100,25 @@ const handleExport = () => {
     // 释放URL对象和移除<a>元素
     URL.revokeObjectURL(url);
     // document.body.removeChild(link);
+  } else {
+    alert("画布检测为空！");
+  }
+};
+
+// 导出SVG
+const handleExportSVG = () => {
+  const data = graph.value.toJSON();
+  if (data.cells.length) {
+    graph.value.toSVG((svgString) => {
+      const base64Data = btoa(svgString);
+      const dataUri = "data:image/svg+xml;base64," + base64Data;
+      // const blob = new Blob([svgString], { type: "image/svg+xml" });
+      // const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = dataUri;
+      link.download = "graph.svg";
+      link.click();
+    });
   } else {
     alert("画布检测为空！");
   }
