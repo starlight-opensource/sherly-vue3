@@ -9,7 +9,7 @@ import type { PaginationProps } from "@pureadmin/table";
 import { reactive, ref, computed, onMounted } from "vue";
 import type { FormRules, FormInstance } from "element-plus";
 import {
-  userBanOne,
+  userUsable,
   userGetOne,
   userListPage,
   userRemoveOne,
@@ -113,7 +113,7 @@ export function useUser() {
           <el-switch
             value={isDisabled()}
             onChange={async val => {
-              await userBanOne({
+              await userUsable({
                 usable: val ? "ENABLE" : "DISABLE",
                 userId: row.userId
               });

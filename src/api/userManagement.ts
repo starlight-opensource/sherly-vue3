@@ -60,9 +60,9 @@ export const userListAll = (params?: UserListAllReqDTO) => {
 };
 
 /** 用户禁用 - 启用 */
-export const userBanOne = (data?: UserBanOneReqDTO) => {
-  return http.request<isEmpty>("put", baseUrlApi("/user/ban_one"), {
-    data
+export const userUsable = (params?: UserBanOneReqDTO) => {
+  return http.request<isEmpty>("put", baseUrlApi("/user/usable"), {
+    params
   });
 };
 
