@@ -5,7 +5,7 @@ export type UserListPageReqDTO = {
   /** 当前页 */
   current?: number;
   /** 部门ids */
-  departmentIds?: number[];
+  departmentIds?: string[];
   /** 用户邮箱  */
   email?: string;
   /** 可用性,可用值:ENABLE,DISABLE */
@@ -37,11 +37,11 @@ export type PageResult = {
   /** 姓名 */
   realName?: string;
   /** 用户id */
-  userId?: number;
+  userId?: string;
   /** 创建时间 */
   createTime?: string;
   /** 部门id */
-  departmentId?: number;
+  departmentId?: string;
   /** 部门名称 */
   departmentName?: string;
   /** 可用性,可用值:ENABLE,DISABLE */
@@ -55,7 +55,7 @@ export type PageResult = {
 /** 用户新增 类型声明 */
 export type UserSaveOneReqDTO = {
   /** 部门编号 */
-  departmentId?: number;
+  departmentId?: string;
   /** 性别,可用值:FEMALE,MALE,UNKNOWN */
   gender?: string;
   /** 手机号 */
@@ -63,21 +63,21 @@ export type UserSaveOneReqDTO = {
   /** 姓名 */
   realName?: string;
   /**  角色ids */
-  roleIds?: number[];
+  roleIds?: string[];
 };
 
 /** 用户编辑 类型声明 */
 export type UserUpdateOneReqDTO = {
   /** 部门编号 */
-  departmentId?: number;
+  departmentId?: string;
   /** 性别,可用值:FEMALE,MALE,UNKNOWN */
   gender?: string;
   /** 姓名 */
   realName?: string;
   /**  角色ids */
-  roleIds?: number[];
+  roleIds?: string[];
   /** 用户编号 */
-  userId?: number;
+  userId?: string;
   /** 手机号 */
   phone?: string;
   /** 昵称 */
@@ -87,19 +87,19 @@ export type UserUpdateOneReqDTO = {
 /** 用户删除 类型声明 */
 export type UserRemoveOneReqDTO = {
   /** 用户编号 */
-  userId?: number;
+  userId?: string;
 };
 
 /** 用户详情 类型声明 */
 export type UserGetOneRespDTO = {
   /** 部门编号 */
-  departmentId?: number;
+  departmentId?: string;
   /** 性别,可用值:FEMALE,MALE,UNKNOWN */
   gender?: string;
   /** 昵称 */
   nickname?: string;
   /** 角色ids */
-  roleIds?: number[];
+  roleIds?: string[];
   /** 用户邮箱 */
   email?: string;
   /** 手机号 */
@@ -107,13 +107,13 @@ export type UserGetOneRespDTO = {
   /** 姓名 */
   realName?: string;
   /** 用户id */
-  userId?: number;
+  userId?: string;
 };
 
 /** 用户查询 类型声明 */
 export type UserListAllReqDTO = {
   /** 部门ids */
-  departmentIds?: number[];
+  departmentIds?: string[];
   /** 用户邮箱 */
   email?: string;
   /** 可用性,可用值:FEMALE,MALE,UNKNOWN */
@@ -125,9 +125,9 @@ export type UserListAllReqDTO = {
   /** 姓名 */
   realName?: string;
   /** 角色ids */
-  roleIds?: number[];
+  roleIds?: string[];
   /** 用户ids */
-  userIds?: number[];
+  userIds?: string[];
 };
 
 export type UserListAllRespDTO = {
@@ -138,7 +138,7 @@ export type UserListAllRespDTO = {
   /** 姓名 */
   realName?: string;
   /** 用户id */
-  userId?: number;
+  userId?: string;
 };
 
 /** 用户禁用 - 启用 类型声明 */
@@ -146,5 +146,5 @@ export type UserBanOneReqDTO = {
   /** 可用性,可用值:ENABLE,DISABLE */
   usable?: string;
   /** 用户id */
-  userId?: number;
+  userId?: string;
 };
