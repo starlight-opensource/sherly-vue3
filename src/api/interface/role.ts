@@ -17,7 +17,7 @@ export type RolePageRespDTO = {
   /** 创建时间 */
   createTime?: string;
   /** 角色编号 */
-  roleId?: number;
+  roleId?: string;
   /** 描述 */
   description?: string;
   /** 角色名称 */
@@ -35,9 +35,9 @@ export type RoleSaveOneReqDTO = {
 /** 角色编辑 类型声明 */
 export type RoleUpdateOneReqDTO = {
   /** 菜单ids */
-  menuIds?: number[];
+  menuIds?: string[];
   /** 角色编号 */
-  roleId?: number;
+  roleId?: string;
   /** 描述 */
   description?: string;
   /** 角色名称 */
@@ -47,5 +47,5 @@ export type RoleUpdateOneReqDTO = {
 /** 角色删除 类型声明 */
 export type RoleRemoveOneReqDTO = {
   /** 角色编号 */
-  roleId?: number;
+  roleId?: string;
 };

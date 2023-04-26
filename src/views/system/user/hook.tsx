@@ -1,10 +1,7 @@
 import dayjs from "dayjs";
 import { roleListPage } from "@/api/role";
 import { RolePageRespDTO } from "@/api/interface/role";
-import {
-  UserGetOneRespDTO,
-  UserListPageRespDTO
-} from "@/api/interface/userManagement";
+import { UserGetOneRespDTO, UserListPageRespDTO } from "@/api/interface/user";
 import type { PaginationProps } from "@pureadmin/table";
 import { reactive, ref, computed, onMounted } from "vue";
 import type { FormRules, FormInstance } from "element-plus";
@@ -15,8 +12,8 @@ import {
   userRemoveOne,
   userSaveOne,
   userUpdateOne
-} from "@/api/userManagement";
-import { UserListPageReqDTO } from "@/api/interface/userManagement";
+} from "@/api/user";
+import { UserListPageReqDTO } from "@/api/interface/user";
 import { DepartmentListTreeRespDTO } from "@/api/interface/department";
 import { departmentListTree } from "@/api/department";
 

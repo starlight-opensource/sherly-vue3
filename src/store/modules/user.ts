@@ -5,7 +5,7 @@ import { routerArrays } from "@/layout/types";
 import { router, resetRouter } from "@/router";
 import { storageSession } from "@pureadmin/utils";
 import { login } from "@/api/login";
-import { UserResult } from "@/api/user";
+import { UserResult } from "@/api/user_temp";
 import { useMultiTagsStoreHook } from "@/store/modules/multiTags";
 import { type DataInfo, setToken, removeToken, sessionKey } from "@/utils/auth";
 

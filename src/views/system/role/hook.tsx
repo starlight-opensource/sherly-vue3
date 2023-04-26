@@ -87,7 +87,7 @@ export function useRole() {
   const title = ref("编辑" as string);
   const type = ref<string>("");
   const ruleForm = ref<RoleUpdateOneReqDTO>({
-    roleId: null,
+    roleId: "",
     roleName: "",
     menuIds: [],
     description: ""

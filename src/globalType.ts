@@ -1,3 +1,2 @@
 /** 空对象 */
-export type isEmpty = {}
-
+export type isEmpty = {};
