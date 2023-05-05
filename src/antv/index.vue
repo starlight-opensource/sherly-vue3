@@ -5,13 +5,13 @@
     <div id="right">
       <div style="margin-bottom: 10px">
         <el-button type="success" plain @click="handleImport"
-          >导入Json</el-button
+          >导入json</el-button
         >
         <el-button type="warning" plain @click="handleExportJSON"
-          >导出Json</el-button
+          >导出json</el-button
         >
-        <el-button type="warning" plain @click="handleExportSVG"
-          >导出SVG</el-button
+        <el-button type="primary" plain @click="handleExportSVG"
+          >导出svg</el-button
         >
       </div>
       <el-form>
@@ -63,7 +63,7 @@ defineComponent({
   },
 });
 
-let graph = ref();
+let graph = ref(null);
 
 onMounted(() => {
   AntVDataFn.initGraph();
@@ -76,7 +76,7 @@ const classValue = ref("");
 const handleClass = () => {
   console.log(graph.value);
   // 更新 class 值
-  // Store.nodeData.attr("new-class", classValue.value);
+  Store.nodeData.attr("new-class", classValue.value);
 };
 
 // 导入
@@ -85,9 +85,8 @@ const handleImport = () => {
   visible.value = true;
 };
 
-// 导出Json
-const handleExportJSON = () => {
-  const data = graph.value.toJSON();
+// 下载
+const handleExport = (data) => {
   if (data.cells.length) {
     const jsonData = JSON.stringify(data);
     // 下载文件
@@ -105,23 +104,26 @@ const handleExportJSON = () => {
   }
 };
 
+// 导出JSON
+const handleExportJSON = () => {
+  const data = graph.value.toJSON();
+  handleExport(data);
+};
+
 // 导出SVG
 const handleExportSVG = () => {
-  const data = graph.value.toJSON();
-  if (data.cells.length) {
-    graph.value.toSVG((svgString) => {
-      const base64Data = btoa(svgString);
-      const dataUri = "data:image/svg+xml;base64," + base64Data;
-      // const blob = new Blob([svgString], { type: "image/svg+xml" });
-      // const url = URL.createObjectURL(blob);
-      const link = document.createElement("a");
-      link.href = dataUri;
-      link.download = "graph.svg";
-      link.click();
-    });
-  } else {
-    alert("画布检测为空！");
-  }
+  graph.value.toSVG((svgString) => {
+    console.log(svgString);
+    const base64Data = btoa(svgString);
+    const dataUri = "data:image/svg+xml;base64," + base64Data;
+    // const blob = new Blob([svgString], { type: "image/svg+xml" });
+    // const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = dataUri;
+    link.download = "graph.svg";
+    link.click();
+  });
+  // console.log(data);
 };
 
 // 打开抽屉
@@ -129,6 +131,7 @@ const visible = ref(false);
 const jsonData = ref("");
 const confirmClick = () => {
   graph.value.fromJSON(JSON.parse(jsonData.value));
+  console.log(JSON.parse(jsonData.value));
   visible.value = false;
   jsonData.value = "";
 };

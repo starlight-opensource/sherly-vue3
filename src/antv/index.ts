@@ -181,7 +181,7 @@ export const AntVData = () => {
       const ports = container.querySelectorAll(
         ".x6-port-body"
       ) as NodeListOf<SVGElement>;
-      console.log("node:mouseenter", "ports === ", ports, container);
+      // console.log("node:mouseenter", "ports === ", ports, container);
       showPorts(ports, flag);
     };
 
@@ -196,8 +196,7 @@ export const AntVData = () => {
     });
 
     graph.on("node:click", ({ cell, node, e, view, port, x, y }) => {
-      // console.log(node);
-      // cell.removeTools();
+      cell.removeTools();
       Store.setNodeData(node);
       console.log(node);
       handleReData(false);

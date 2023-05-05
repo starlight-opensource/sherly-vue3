@@ -1,62 +1,3 @@
-import icon1 from "@/assets/images/icon1.svg";
-import icon2 from "@/assets/images/icon2.svg";
-import icon3 from "@/assets/images/icon3.svg";
-import icon4 from "@/assets/images/icon4.svg";
-import icon5 from "@/assets/images/icon5.svg";
-import icon6 from "@/assets/images/icon6.svg";
-import icon7 from "@/assets/images/icon7.svg";
-import icon8 from "@/assets/images/icon8.svg";
-import icon9 from "@/assets/images/icon9.svg";
-import icon10 from "@/assets/images/icon10.svg";
-import icon11 from "@/assets/images/icon11.svg";
-import icon12 from "@/assets/images/icon12.svg";
-import icon13 from "@/assets/images/icon13.svg";
-import icon14 from "@/assets/images/icon14.svg";
-import icon15 from "@/assets/images/icon15.svg";
-import icon16 from "@/assets/images/icon16.svg";
-import icon17 from "@/assets/images/icon17.svg";
-import icon18 from "@/assets/images/icon18.svg";
-import icon19 from "@/assets/images/icon19.svg";
-import icon20 from "@/assets/images/icon20.svg";
-import icon21 from "@/assets/images/icon21.svg";
-import icon22 from "@/assets/images/icon22.svg";
-import icon23 from "@/assets/images/icon23.svg";
-import icon24 from "@/assets/images/icon24.svg";
-import icon25 from "@/assets/images/icon25.svg";
-import icon26 from "@/assets/images/icon26.svg";
-import icon27 from "@/assets/images/icon27.svg";
-import icon28 from "@/assets/images/icon28.svg";
-import icon29 from "@/assets/images/icon29.svg";
-import icon30 from "@/assets/images/icon30.svg";
-import icon31 from "@/assets/images/icon31.svg";
-import icon32 from "@/assets/images/icon32.svg";
-import icon33 from "@/assets/images/icon33.svg";
-import icon34 from "@/assets/images/icon34.svg";
-import icon35 from "@/assets/images/icon35.svg";
-import icon36 from "@/assets/images/icon36.svg";
-import icon37 from "@/assets/images/icon37.svg";
-import icon38 from "@/assets/images/icon38.svg";
-import icon39 from "@/assets/images/icon39.svg";
-import icon40 from "@/assets/images/icon40.svg";
-import icon41 from "@/assets/images/icon41.svg";
-import icon42 from "@/assets/images/icon42.svg";
-import icon43 from "@/assets/images/icon43.svg";
-import icon44 from "@/assets/images/icon44.svg";
-import icon45 from "@/assets/images/icon45.svg";
-import icon46 from "@/assets/images/icon46.svg";
-import icon47 from "@/assets/images/icon47.svg";
-import icon48 from "@/assets/images/icon48.svg";
-import icon49 from "@/assets/images/icon49.svg";
-import icon50 from "@/assets/images/icon50.svg";
-import icon51 from "@/assets/images/icon51.svg";
-import icon52 from "@/assets/images/icon52.svg";
-import icon53 from "@/assets/images/icon53.svg";
-import icon54 from "@/assets/images/icon54.svg";
-import icon55 from "@/assets/images/icon55.svg";
-import icon56 from "@/assets/images/icon56.svg";
-import icon57 from "@/assets/images/icon57.svg";
-import icon58 from "@/assets/images/icon58.svg";
-
 export const EDGE_TOOLS = [
   {
     name: "button-remove", // 工具名称
@@ -249,234 +190,234 @@ export const list1 = [
 export const list2 = [
   {
     label: "",
-    image: icon1,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon1.svg",
   },
   {
     label: "",
-    image: icon2,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon2.svg",
   },
   {
     label: "",
-    image: icon3,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon3.svg",
   },
   {
     label: "",
-    image: icon4,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon4.svg",
   },
   {
     label: "",
-    image: icon5,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon5.svg",
   },
   {
     label: "",
-    image: icon6,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon6.svg",
   },
   {
     label: "",
-    image: icon7,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon7.svg",
   },
   {
     label: "",
-    image: icon8,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon8.svg",
   },
   {
     label: "",
-    image: icon9,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon9.svg",
   },
   {
     label: "",
-    image: icon10,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon10.svg",
   },
   {
     label: "",
-    image: icon11,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon11.svg",
   },
   {
     label: "",
-    image: icon12,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon12.svg",
   },
   {
     label: "",
-    image: icon13,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon13.svg",
   },
   {
     label: "",
-    image: icon14,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon14.svg",
   },
   {
     label: "",
-    image: icon15,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon15.svg",
   },
   {
     label: "",
-    image: icon16,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon16.svg",
   },
   {
     label: "",
-    image: icon17,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon17.svg",
   },
   {
     label: "",
-    image: icon18,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon18.svg",
   },
   {
     label: "",
-    image: icon19,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon19.svg",
   },
   {
     label: "",
-    image: icon20,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon20.svg",
   },
   {
     label: "",
-    image: icon21,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon21.svg",
   },
   {
     label: "",
-    image: icon22,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon22.svg",
   },
   {
     label: "",
-    image: icon23,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon23.svg",
   },
   {
     label: "",
-    image: icon24,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon24.svg",
   },
   {
     label: "",
-    image: icon25,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon25.svg",
   },
   {
     label: "",
-    image: icon26,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon26.svg",
   },
   {
     label: "",
-    image: icon27,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon27.svg",
   },
   {
     label: "",
-    image: icon28,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon28.svg",
   },
   {
     label: "",
-    image: icon29,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon29.svg",
   },
   {
     label: "",
-    image: icon30,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon30.svg",
   },
   {
     label: "",
-    image: icon31,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon31.svg",
   },
   {
     label: "",
-    image: icon32,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon32.svg",
   },
   {
     label: "",
-    image: icon33,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon33.svg",
   },
   {
     label: "",
-    image: icon34,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon34.svg",
   },
   {
     label: "",
-    image: icon35,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon35.svg",
   },
   {
     label: "",
-    image: icon36,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon36.svg",
   },
   {
     label: "",
-    image: icon37,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon37.svg",
   },
   {
     label: "",
-    image: icon38,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon38.svg",
   },
   {
     label: "",
-    image: icon39,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon39.svg",
   },
   {
     label: "",
-    image: icon40,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon40.svg",
   },
   {
     label: "",
-    image: icon41,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon41.svg",
   },
   {
     label: "",
-    image: icon42,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon42.svg",
   },
   {
     label: "",
-    image: icon43,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon43.svg",
   },
   {
     label: "",
-    image: icon44,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon44.svg",
   },
   {
     label: "",
-    image: icon45,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon45.svg",
   },
   {
     label: "",
-    image: icon46,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon46.svg",
   },
   {
     label: "",
-    image: icon47,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon47.svg",
   },
   {
     label: "",
-    image: icon48,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon48.svg",
   },
   {
     label: "",
-    image: icon49,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon49.svg",
   },
   {
     label: "",
-    image: icon50,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon50.svg",
   },
   {
     label: "",
-    image: icon51,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon51.svg",
   },
   {
     label: "",
-    image: icon52,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon52.svg",
   },
   {
     label: "",
-    image: icon53,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon53.svg",
   },
   {
     label: "",
-    image: icon54,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon54.svg",
   },
   {
     label: "",
-    image: icon55,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon55.svg",
   },
   {
     label: "",
-    image: icon56,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon56.svg",
   },
   {
     label: "",
-    image: icon57,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon57.svg",
   },
   {
     label: "",
-    image: icon58,
+    image: "http://local.vrmaker.vip:38080/JXT-images/icon58.svg",
   },
 ];
