@@ -14,7 +14,6 @@ let container: HTMLElement | null;
 
 onMounted(() => {
   container = document.getElementById("container");
-  console.log(window.innerWidth, window.innerHeight);
   init(container);
 });
 </script>

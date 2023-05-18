@@ -1,4 +1,4 @@
-import { Graph, Cell } from "@antv/x6";
+import { Graph, Cell, Shape } from "@antv/x6";
 import { data } from "./data";
 export const init = (el: HTMLElement) => {
   Graph.registerNode(
@@ -94,8 +94,30 @@ export const init = (el: HTMLElement) => {
     true
   );
 
+  Shape.HTML.register({
+    shape: "custom-html",
+    width: 160,
+    height: 80,
+    html() {
+      return `
+        <div 
+            style="
+                height: 100%;
+                color: #666;
+                background-color:#fff;
+            "
+        >
+            自定义节点
+        </div>
+      `;
+    },
+  });
+
   const graph = new Graph({
     container: el!,
+    autoResize: true,
+    panning: true,
+    mousewheel: true,
     connecting: {
       router: "orth",
     },
