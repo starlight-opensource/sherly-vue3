@@ -4,10 +4,13 @@ import { createPinia } from "pinia";
 import "@/assets/style.less";
 import ElementPlus from "element-plus";
 import "element-plus/dist/index.css";
+import router from "@/router/router";
+import "@/assets/common.less";
+import "@/assets/global.less";
 
 const app = createApp(App);
 
 // 创建Pinia实例
 const pinia = createPinia();
 
-app.use(pinia).use(ElementPlus).mount("#app");
+app.use(pinia).use(router).use(ElementPlus).mount("#app");
