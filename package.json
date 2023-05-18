@@ -8,7 +8,7 @@
     "lint": "vue-cli-service lint"
   },
   "dependencies": {
-    "@antv/x6": "^2.5.5",
+    "@antv/x6": "^2.10.1",
     "@antv/x6-plugin-clipboard": "^2.1.4",
     "@antv/x6-plugin-export": "^2.1.5",
     "@antv/x6-plugin-history": "^2.2.0",
