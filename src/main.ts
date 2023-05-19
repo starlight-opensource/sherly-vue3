@@ -5,8 +5,9 @@ import "@/assets/style.less";
 import ElementPlus from "element-plus";
 import "element-plus/dist/index.css";
 import router from "@/router/router";
-import "@/assets/common.less";
-import "@/assets/global.less";
+import "@/assets/css/common.less";
+import "@/assets/css/global.less";
+import "@/assets/css/node.less";
 
 const app = createApp(App);
 

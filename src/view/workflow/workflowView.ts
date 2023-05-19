@@ -22,6 +22,23 @@ export const init = (el: HTMLElement) => {
     }
   });
 
+  graph.on("node:click", ({ x, y, node }) => {
+    switch (node.shape) {
+      case "event":
+        console.log("点击节点", node);
+        graph.addNode({
+          shape: "custom-html2",
+          x: x - 50,
+          y: y + 100,
+          source: node.id,
+        });
+        break;
+      default:
+        console.log("点击节点", node);
+        return;
+    }
+  });
+
   graph.resetCells(cells);
   graph.zoomToFit({ padding: 10, maxScale: 1 });
 };
